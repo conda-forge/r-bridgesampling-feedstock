@@ -3,7 +3,7 @@
 
 package:
   name: r-bridgesampling
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e85f4fa1d1c226e485b5ffb71b83c6d80d7d6a1083795af3e526b9c87929e998
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
